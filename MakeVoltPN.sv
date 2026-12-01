@@ -5,19 +5,25 @@ module MakeVoltPN
   output V_Plus,
   output V_Minus
 );
-  DifferentialQBit LinkVddVss
+  tri Neutral;
+  DifferentialQBit LinkVddToNeutral
   (
-    rVdd,
-    rVss
+    Vdd,
+    Neutral
+  );
+  DifferentialQBit LinkNeutralToVss
+  (
+    Neutral,
+    Vss
   );
   DifferentialQBit MakeV_Minus
   (
-    rVss,
+    Vss,
     V_Minus
   );
   DifferentialQBit MakeV_Plus
   (
     V_Plus,
-    rVdd
+    Vdd
   );
 endmodule
