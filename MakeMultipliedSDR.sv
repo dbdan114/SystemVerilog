@@ -8,6 +8,7 @@ module MakeMultipliedSDR
   input wire VPlus,
   input wire VMinus
 );
+  wire bit0 = 1'b0;
   tri TempHigherClock;
   tri TempLowerClock;
 
@@ -16,7 +17,7 @@ module MakeMultipliedSDR
     VPlus,
     HigherClock,
     TempHigherClock,
-    1'b0,
+    bit0,
     VMinus
   );
 
@@ -25,7 +26,7 @@ module MakeMultipliedSDR
     VPlus,
     LowerClock,
     TempLowerClock,
-    1'b0,
+    bit0,
     VMinus
   );
 
