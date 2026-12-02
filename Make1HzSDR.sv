@@ -8,15 +8,17 @@ module Make1HzSDR
   input wire Logic0,
   input wire Logic1
 );
+  wire bit0 = 1'b0;
+  wire bitx = 1'bx;
   tri Temp1Hz1;
   tri Temp1Hz2;
 
   OpAmpSEO MakeTemp1Hz1
   (
     VPlus,
-    1'bx,
+    bitx,
     Temp1Hz1,
-    1'b0,
+    bit0,
     VMinus
   );
 
