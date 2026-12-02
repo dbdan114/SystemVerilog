@@ -16,7 +16,7 @@ module Make1HzSDR
     VPlus,
     1'bx,
     Temp1Hz1,
-    1'b0
+    1'b0,
     VMinus
   );
 
