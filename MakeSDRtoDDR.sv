@@ -8,10 +8,11 @@ module MakeSDRtoDDR
   inout tri Vplus,
   inout tri Vminus
 );
+  wire bit1 = 1'b1;
   OpAmpDO MakeClockPN
   (
     Vplus,
-    1'b1,
+    bit1,
     ClockP,
     ClockN,
     Clock,
