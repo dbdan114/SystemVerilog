@@ -6,16 +6,24 @@ module and_B_to_A
   input tri A,
   input tri B
 );
+  tri TempData;
   pmos For0
   (
-    outputData,
+    TempData,
     Logic0,
     B
   );
   nmos For1
   (
-    outputData,
+    TempData,
     A,
     B
+  );
+  _buf GetTempData
+  (
+    outputData,
+    Logic0,
+    Logic1,
+    TempData
   );
   endmodule
